@@ -1,1 +1,1 @@
-print("tech")
+print("tech_nihao")
